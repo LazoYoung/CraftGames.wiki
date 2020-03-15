@@ -1,6 +1,7 @@
 # CraftGames Wiki
 Welcome to the CraftGames wiki!  
 Refer to the index below to find the page you're looking for.
+__This plugin is under heavy development!__ Content may change widely over time.
 
 ## Index
 ### In-Game Command
