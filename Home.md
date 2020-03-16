@@ -5,7 +5,7 @@ __This plugin is under heavy development!__ Content may change widely over time.
 
 ## Index
 ### In-Game Command
-1. [[/ctag|Command_ctag]]
+1. [[/ctag|Coordinate Tags#명령어]]
 2. [[/game|Command_game]]
 ### Configuration form
 1. [[Layout]]
