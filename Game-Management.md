@@ -5,6 +5,6 @@
 |/game start (title) (map)|title: 게임 타이틀<br>map: 맵 ID|게임 맵을 선택하고 바로 시작합니다.|
 |/game stop (id)|id: 실행중인 게임의 인스턴트ID|실행중인 게임을 강제로 끝냅니다.|
 |/game edit (title) (map)|title: 게임 타이틀<br>map: 맵 ID|게임 맵을 수정하기 위해 에디터 모드에 진입합니다.|
-|/game save| |게임 맵과 [[좌표 태그|Coordinate Tag]]를 저장하고, 에디터 모드를 종료합니다.|
+|/game save| |게임 맵과 [[Coordinate Tag]]를 저장하고, 에디터 모드를 종료합니다.|
 |/game script (script) execute ||스크립트를 선택하여 실행합니다. 에디터 모드에서만 작동합니다.|
   
