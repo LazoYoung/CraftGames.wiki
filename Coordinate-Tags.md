@@ -1,5 +1,5 @@
 ## 개요
-[[/ctag 명령어|Command_ctag]]로 좌표 태그를 지정하고, 스크립트에서 이를 활용할 수 있다.  
+[[/ctag 명령어|https://github.com/LazoYoung/CraftGames/wiki/Coordinate-Tags#%EB%AA%85%EB%A0%B9%EC%96%B4]]로 좌표 태그를 지정하고, 스크립트에서 이를 활용할 수 있다.  
 좌표 값은 용도에 따라 두 가지로 분류한다.  
 
 ## 규칙
