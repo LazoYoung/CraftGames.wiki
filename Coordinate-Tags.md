@@ -28,8 +28,8 @@
 |`/ctag select (-flag) (value)`|태그를 조회, 조작할 대상을 지정합니다.|
 |`/ctag create (tag) (mode)`|태그를 생성하고 이름을 부여합니다.<br>`/ctag capture` 명령어로 좌표를 캡처해둔 상태에서 사용하십시오.|
 |`/ctag remove (tag)`|태그를 삭제합니다.|
-|`/ctag capture (mode)`|현위치를 기준으로 좌표를 한 개를 등록합니다.|
-|`/ctag list`|선택한 태그 목록을 조회합니다.|
+|`/ctag capture (tag)`|선택한 태그에 좌표를 한 개를 등록합니다.<br>블록 모드의 경우, 블록을 클릭해야 합니다.|
+|`/ctag list [[-option] value]`|태그 목록을 조회합니다.<br>명령어 입력 시, Tab 단축키로 사용가능한 옵션을 확인하세요.|
 |`/ctag tp (tag)`|해당 태그에 등록된 좌표(캡처)를 무작위로 골라 이동합니다.|
 |`/ctag tp (tag) (index)`|해당 태그에 등록된 좌표(캡처) 중 하나를 선택하여 이동합니다.|
   
