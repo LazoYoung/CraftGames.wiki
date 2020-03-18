@@ -47,8 +47,8 @@
     * 쿨타임
 
 ## 맵 모듈
-* [[좌표 태그 조작|Coordinate Tags]]
-* 스캐미틱 조작
+* [[좌표 태그 조회|Coordinate Tags]]
+* 스캐미틱 설치, 파괴
 * [월드 장벽](https://minecraft.gamepedia.com/World_border) 조작
 * 파티클, 소리 생성
 
