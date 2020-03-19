@@ -21,7 +21,7 @@
 * [[개인 스폰 좌표|Coordinate Tags]]
 * [[팀 스폰 좌표|Coordinate Tags]]
 * [[관전자 스폰 좌표|Coordinate Tags]]
-* 몹 스폰 - MythicMobs 지원, [[좌표 태그|Coordinate Tags] 활용
+* 몹 스폰 - MythicMobs 지원, [[좌표 태그|Coordinate Tags]] 활용
 
 ## 팀 모듈
 * 팀 종류 설정: [[스폰 좌표|Coordinate Tags]], 색깔, 이름
