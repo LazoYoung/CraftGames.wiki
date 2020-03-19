@@ -15,6 +15,6 @@
 |`/game save`||게임 맵과 [[Coordinate Tags]]를 저장하고, 에디터 모드를 종료합니다.|
 |`/game script (script) execute`|script: 스크립트 이름|스크립트를 선택하여 실행합니다. 에디터 모드에서만 작동합니다.|
   
-## 에디터 모드
+### 에디터 모드
 `/game edit (title) (map)`로 에디터 모드에 진입하여 [[좌표 태그|Coordinate Tags]]와 맵 월드를 관리할 수 있습니다.  
 변경사항을 저장하고 에디터 모드를 종료하려면 `/game save`를 입력하세요.
