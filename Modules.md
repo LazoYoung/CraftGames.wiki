@@ -19,7 +19,7 @@
 
 ## 스폰 모듈
 * [[개인 스폰 좌표|Coordinate Tags]]
-* [[팀 스폰 좌표|Coordinate Tags]]
+* [[에디터 스폰 좌표|Coordinate Tags]]
 * [[관전자 스폰 좌표|Coordinate Tags]]
 * 몹 스폰 - MythicMobs 지원, [[좌표 태그|Coordinate Tags]] 활용
 
