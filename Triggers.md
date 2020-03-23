@@ -3,7 +3,7 @@ You should add some triggers in your script by calling the functions like: addDe
 These functions in common return an `Integer` value, which represents the __Trigger ID__.  
 You may disable a trigger by calling `removeTrigger(Integer)` anytime you'd like to.
 
-## Triggers in Player Module
+## Player Module
 ### Death Trigger
 - `PlayerModule.addDeathTrigger(Player, Consumer<Player>)`
   - Consumer executes when the given player dies.
@@ -12,7 +12,7 @@ You may disable a trigger by calling `removeTrigger(Integer)` anytime you'd like
 - `PlayerModule.addDeathTrigger(Consumer<Player>)`
   - Consumer executes when any player dies.
 
-## Triggers in World module
+## World module
 ### Area Trigger
 Consumer executes when a player enters fixed range of area:
 - `PlayerModule.addAreaTrigger(BlockCapture, Consumer<Player>)`
