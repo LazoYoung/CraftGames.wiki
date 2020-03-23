@@ -11,3 +11,6 @@ __This plugin is under heavy development!__ Content may change widely over time.
 1. [[Layout]]
 2. [[Modules]]
 3. [[Coordinate Tags]]
+4. [[Shop]]
+5. [[Kit]]
+6. [[User data]]
