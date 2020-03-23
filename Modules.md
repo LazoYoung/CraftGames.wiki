@@ -51,11 +51,12 @@
 * 스캐미틱 조작
 * [월드 장벽](https://minecraft.gamepedia.com/World_border) 조작
 * 파티클, 소리 생성
+* [[영역 트리거|Triggers#area-trigger]]
 
 ## 전리품 모듈
 이 모듈을 사용하더라도, 보상 책정 방법은 스크립트로 직접 작성해야 한다.
-* [[Loot table|https://minecraft.gamepedia.com/Loot_table]]: 전리품 상자를 채우거나, 점수에 따른 차등 보상을 구현하는데 사용된다.
-* Vault API - 보상으로 돈을 지급하는데 사용된다.
+* [[Loot table|https://minecraft.gamepedia.com/Loot_table]] 파일 읽기
+* 전리품 상자 채우기
 
 ## 아이템 모듈
 * 아이템 모드
@@ -64,19 +65,18 @@
   * 던전: 유저들이 소장 아이템을 가져오는 것을 허용한다.
   * 선택 안 함(기본 값)
 * 인벤토리 복구 여부
-* 전리품 상자 지정
 
 ## 종료 모듈
 * 종료 후 대기시간
 * 복귀 설정
   * 허브 서버로 이동
   * 허브 월드로 이동
+* [[종료 트리거|Triggers#finish-trigger]]
 
-## 스케줄러 모듈
-일정 주기마다 또는 지정된 시간에 스크립트 함수를 실행할 수 있다.
-
-## 게임 이벤트 모듈
-게임 중 발생하는 여러가지 이벤트를 제공한다. e.g. GameStartEvent, PlayerDeathEvent, BlockPlaceEvent
+## 스크립트 모듈
+* 스케줄러: 어떤 시점에서 일련의 코드를 일정 주기로 반복 실행하거나, 지정된 시간에 맞추어 실행하는 기능을 제공한다.
+* 이벤트: 버킷 이벤트를 모니터링하는 함수를 등록한다. _(Event is hooked via Reflection)_
+* 사용자 정의 스크립트 함수 호출
 
 ## 접근성 모듈
 * 파티 단체참여를 허용한다. 정원을 초과하면 남은 인원은 관전시킨다.
