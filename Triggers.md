@@ -1,5 +1,6 @@
 ## What is Trigger?
-트리거는 이벤트의 진화형이다. 이벤트 대상을 명확히 지정할 수 있고, 이미 등록된 트리거를 삭제할 수도 있다.
+이벤트를 보다 간편하게 모니터링할 수 있게 만든 형태이다.  
+이벤트와 달리 등록 시점에서 대상을 명확히 지정할 수 있고, 트리거를 비활성화할 수도 있다.  
 
 ## Adding/removing triggers
 You can add a trigger in your script by calling relevant function like: addDeathTrigger()  
