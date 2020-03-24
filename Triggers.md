@@ -33,6 +33,7 @@ Team team = ... // Assume you have a team instance.
 
 /*
  * The `bc` receives 2 objects - the `player` who killed the `entity`.
+ * addScoreTo(Player) is an imaginary function for explanation purpose.
  */
 BiConsumer<Player, Entity> bc = { player, entity -> addScoreTo(player) };
 PlayerModule.addKillTrigger(team, bc);
@@ -40,6 +41,7 @@ PlayerModule.addKillTrigger(team, bc);
 /* 
  * The `p` receives Player who died, then returns
  * Boolean which determines if he/she can respawn or not.
+ * canRespawn(Player) is an imaginary function for explanation purpose.
  */
 Predicate<Player> p = player -> canRespawn(player);
 PlayerModule.addDeathTrigger(team, p);
