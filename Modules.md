@@ -34,10 +34,12 @@
 > 만약 모든 유저가 준비되면 게임을 곧바로 시작한다.
 
 ## 팀 모듈
-* 팀 종류 설정: [[스폰 좌표|Coordinate Tags]], 색깔, 이름
+* 팀별 [[스폰 좌표|Coordinate Tags]]
+* 팀 조회 및 [설정](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/scoreboard/Team.html)
 * 플레이어를 특정 팀에 할당/변경
+* 팀 점수 조작
 * 팀원 조회
-* 팀 채팅
+* 팀 채팅기능
 
 ## 플레이어 모듈
 * UI 출력
