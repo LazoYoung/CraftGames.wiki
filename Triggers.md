@@ -13,11 +13,11 @@ You may disable a trigger by calling `removeTrigger(Integer)` anytime you'd like
 
 ### Kill Trigger
 - `PlayerModule.addKillTrigger(Player, BiConsumer<Player, Entity>)`
-  - Consumer executes when the given player kills an entity.
+  - BiConsumer executes when the given player kills an entity.
 - `PlayerModule.addKillTrigger(Team, BiConsumer<Player, Entity>)`
-  - Consumer executes when one of the players in the given team kills an entity.
+  - BiConsumer executes when one of the players in the given team kills an entity.
 - `PlayerModule.addKillTrigger(BiConsumer<Player, Entity>)`
-  - Consumer executes when any player kills an entity.
+  - BiConsumer executes when any player kills an entity.
 
 ### Death Trigger
 - `PlayerModule.addDeathTrigger(Player, Consumer<Player>)`
