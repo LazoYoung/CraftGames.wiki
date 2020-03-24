@@ -27,9 +27,12 @@
 * [[에디터 스폰 좌표|Coordinate Tags]]
 * [[관전자 스폰 좌표|Coordinate Tags]]
 * 몹 스폰 - MythicMobs 지원, [[좌표 태그|Coordinate Tags]] 활용
+* 리스폰 타이머
 
 ## 팀 모듈
 * 팀 종류 설정: [[스폰 좌표|Coordinate Tags]], 색깔, 이름
+* 플레이어를 특정 팀에 할당/변경
+* 팀원 조회
 * 팀 채팅
 
 ## 플레이어 모듈
@@ -39,20 +42,13 @@
   * 스코어보드
   * 액션바
   * 타이틀
-* 경험치바 조작
-* 포션 효과 부여
-* 팀 조회, 변경
-* 텔레포트
+* 플레이어 인스턴스 추출
+* 플레이어 내쫓기 (탈락 처리)
 * 플레이어 이름표 표시여부
-
-## 탈락 모듈
-* 탈락 후 처리
-  * 관전 모드 (기본 값)
-  * 리스폰 모드
-    * 쿨타임
+* [[사망 트리거|Triggers#death-trigger]]
 
 ## 맵 모듈
-* 블록 조작 [[(좌표 태그)|Coordinate Tags]]
+* 블록 조작 ([[좌표 태그|Coordinate Tags]])
 * 스캐미틱 조작
 * [월드 장벽](https://minecraft.gamepedia.com/World_border) 조작
 * 파티클, 소리 생성
@@ -60,7 +56,7 @@
 
 ## 전리품 모듈
 이 모듈을 사용하더라도, 보상 책정 방법은 스크립트로 직접 작성해야 한다.
-* [[Loot table|https://minecraft.gamepedia.com/Loot_table]] 파일 읽기
+* [Loot table](https://minecraft.gamepedia.com/Loot_table) 파일 읽기
 * 전리품 상자 채우기
 
 ## 아이템 모듈
