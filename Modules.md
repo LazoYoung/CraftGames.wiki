@@ -45,6 +45,7 @@
 * 플레이어 인스턴스 추출
 * 플레이어 내쫓기 (탈락 처리)
 * 플레이어 이름표 표시여부
+* [[킬 트리거|Triggers#kill-trigger]]
 * [[사망 트리거|Triggers#death-trigger]]
 
 ## 맵 모듈
