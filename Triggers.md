@@ -3,24 +3,22 @@
 이벤트와 달리 등록 시점에서 대상을 명확히 지정할 수 있고, 트리거를 비활성화할 수도 있다.  
 
 
-## Adding/removing triggers
-You can add a trigger in your script by calling relevant function like: addDeathTrigger()  
-These functions in common return an `Integer` value, which represents the __Trigger ID__.  
-You may disable a trigger by calling `removeTrigger(Integer)` anytime you'd like to.
-
+## Setting a trigger
+Add a trigger in your script by calling relevant function. Find the list of available functions below.
+Note that you can override an existing trigger by calling the same function once again.
 
 ## Player Module
 
 ### Kill Trigger
-- `PlayerModule.addKillTrigger(Player, BiConsumer<Player, Entity>)`
+- `PlayerModule.setKillTrigger(Player, BiConsumer<Player, Entity>)`
   - BiConsumer executes when the given player kills an entity.
-- `PlayerModule.addKillTrigger(BiConsumer<Player, Entity>)`
+- `PlayerModule.setKillTrigger(BiConsumer<Player, Entity>)`
   - BiConsumer executes when any player kills an entity.
 
 ### Death Trigger
-- `PlayerModule.addDeathTrigger(Player, Predicate<Player>)`
+- `PlayerModule.setDeathTrigger(Player, Predicate<Player>)`
   - Predicate executes when the given player dies.
-- `PlayerModule.addDeathTrigger(Predicate<Player>)`
+- `PlayerModule.setDeathTrigger(Predicate<Player>)`
   - Predicate executes when any player dies.
 
 ### Example in Java
@@ -30,7 +28,7 @@ You may disable a trigger by calling `removeTrigger(Integer)` anytime you'd like
  * addScoreTo(Player) is an imaginary function for explanation purpose.
  */
 BiConsumer<Player, Entity> bc = { player, entity -> addScoreTo(player) };
-PlayerModule.addKillTrigger(bc);
+PlayerModule.setKillTrigger(bc);
 
 /* 
  * The Predicate receives Player who died, then returns
@@ -38,7 +36,7 @@ PlayerModule.addKillTrigger(bc);
  * canRespawn(Player) is an imaginary function for explanation purpose.
  */
 Predicate<Player> pr = { player -> canRespawn(player) };
-PlayerModule.addDeathTrigger(pr);
+PlayerModule.setDeathTrigger(pr);
 ```
 
 
@@ -46,7 +44,7 @@ PlayerModule.addDeathTrigger(pr);
 
 ### Area Trigger
 Consumer executes when a player enters fixed range of area:
-- `PlayerModule.addAreaTrigger(BlockCapture, Consumer<Player>)`
+- `PlayerModule.setAreaTrigger(BlockCapture, Consumer<Player>)`
   - Add a trigger centering a spherical area.
-- `PlayerModule.addAreaTrigger(CuboidCapture, Consumer<Player>)`
+- `PlayerModule.setAreaTrigger(CuboidCapture, Consumer<Player>)`
   - Add a trigger representing a cuboid area.
