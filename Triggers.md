@@ -14,37 +14,31 @@ You may disable a trigger by calling `removeTrigger(Integer)` anytime you'd like
 ### Kill Trigger
 - `PlayerModule.addKillTrigger(Player, BiConsumer<Player, Entity>)`
   - BiConsumer executes when the given player kills an entity.
-- `PlayerModule.addKillTrigger(Team, BiConsumer<Player, Entity>)`
-  - BiConsumer executes when one of the players in the given team kills an entity.
 - `PlayerModule.addKillTrigger(BiConsumer<Player, Entity>)`
   - BiConsumer executes when any player kills an entity.
 
 ### Death Trigger
 - `PlayerModule.addDeathTrigger(Player, Predicate<Player>)`
   - Predicate executes when the given player dies.
-- `PlayerModule.addDeathTrigger(Team, Predicate<Player>)`
-  - Predicate executes when one of the players in the given team dies.
 - `PlayerModule.addDeathTrigger(Predicate<Player>)`
   - Predicate executes when any player dies.
 
 ### Example in Java
 ```java
-Team team = ... // Assume you have a team instance.
-
 /*
  * The `bc` receives 2 objects - the `player` who killed the `entity`.
  * addScoreTo(Player) is an imaginary function for explanation purpose.
  */
 BiConsumer<Player, Entity> bc = { player, entity -> addScoreTo(player) };
-PlayerModule.addKillTrigger(team, bc);
+PlayerModule.addKillTrigger(bc);
 
 /* 
  * The `p` receives Player who died, then returns
  * Boolean which determines if he/she can respawn or not.
  * canRespawn(Player) is an imaginary function for explanation purpose.
  */
-Predicate<Player> p = player -> canRespawn(player);
-PlayerModule.addDeathTrigger(team, p);
+Predicate<Player> pr = { player -> canRespawn(player) };
+PlayerModule.addDeathTrigger(pr);
 ```
 
 
