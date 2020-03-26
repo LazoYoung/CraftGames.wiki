@@ -4,8 +4,9 @@
 
 
 ## Setting a trigger
-Add a trigger in your script by calling relevant function. Find the list of available functions below.
-Note that you can override an existing trigger by calling the same function once again.
+Add a trigger in your script by calling relevant function.  
+Find the list of available functions below.  
+Note that you can override an existing trigger by calling the same function once again.  
 
 ## Player Module
 
