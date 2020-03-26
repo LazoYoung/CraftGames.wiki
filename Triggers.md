@@ -26,14 +26,14 @@ You may disable a trigger by calling `removeTrigger(Integer)` anytime you'd like
 ### Example in Java
 ```java
 /*
- * The `bc` receives 2 objects - the `player` who killed the `entity`.
+ * The BiConsumer receives 2 objects - the `player` who killed the `entity`.
  * addScoreTo(Player) is an imaginary function for explanation purpose.
  */
 BiConsumer<Player, Entity> bc = { player, entity -> addScoreTo(player) };
 PlayerModule.addKillTrigger(bc);
 
 /* 
- * The `p` receives Player who died, then returns
+ * The Predicate receives Player who died, then returns
  * Boolean which determines if he/she can respawn or not.
  * canRespawn(Player) is an imaginary function for explanation purpose.
  */
