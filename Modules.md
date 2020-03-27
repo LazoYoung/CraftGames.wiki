@@ -7,14 +7,10 @@
 # 모듈 목록
 
 ## 게임 모듈
-* [[개인 스폰 좌표|Coordinate Tags]]
-* [[에디터 스폰 좌표|Coordinate Tags]]
-* [[관전자 스폰 좌표|Coordinate Tags]]
 * 진행시간 설정
 * 인원제한 설정
 * 중도참여 여부
 * 게임모드 설정
-* 리스폰 타이머 설정
 * 공지 채팅 메시지 출력
 
 ## 대기실 모듈
@@ -40,6 +36,10 @@
 * 개별 채팅 메시지 출력
 * 플레이어 조회 (전체 생존자, 팀, 사망자)
 * 탈락시키기 (관전 모드로 전환)
+* 리스폰 타이머 설정
+* [[개인 스폰 좌표|Coordinate Tags]]
+* [[에디터 스폰 좌표|Coordinate Tags]]
+* [[관전자 스폰 좌표|Coordinate Tags]]
 * [[킬 트리거|Triggers#kill-trigger]]
 * [[사망 트리거|Triggers#death-trigger]]
 
