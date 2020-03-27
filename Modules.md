@@ -68,8 +68,25 @@
 
 ## 스크립트 모듈
 * 스케줄러: 어떤 시점에서 일련의 코드를 일정 주기로 반복 실행하거나, 지정된 시간에 맞추어 실행하는 기능을 제공한다.
-* 이벤트: 버킷 이벤트를 모니터링하는 함수를 등록한다. _(Event is hooked via Reflection)_
 * 사용자 정의 스크립트 함수 호출
+
+## 이벤트 모듈
+버킷 이벤트, 게임 이벤트를 모니터링하는 함수를 등록한다.
+
+### 스크립트 예시
+```Groovy
+// 게임 참가 이벤트 모니터링 시작
+EventModule.attachMonitor("PlayerJoinGameEvent", { event ->
+    event.getPlayer().sendMessage("Welcome to this game lobby!")
+})
+
+EventModule.attachMonitor("GameStartEvent", { event ->
+    GameModule.broadcast("Let the game begin!")
+    
+    // 게임 참가 이벤트 모니터링 종료
+    EventModule.detachMonitor("PlayerJoinGameEvent")
+})
+```
 
 ## 접근성 모듈
 * 파티 단체참여를 허용한다. 정원을 초과하면 남은 인원은 관전시킨다.
