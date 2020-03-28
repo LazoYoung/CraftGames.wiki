@@ -50,11 +50,9 @@
 * 몹 사망 트리거
 * 몹 타입 판별
 
-## 맵 모듈
-* 블록 조작 ([[좌표 태그|Coordinate Tags]])
-* 스캐미틱 조작
+## 월드 모듈
+* 스캐미틱 설치
 * [월드 장벽](https://minecraft.gamepedia.com/World_border) 조작
-* 파티클, 소리 생성
 * [[영역 트리거|Triggers#area-trigger]]
 
 ## 아이템 모듈
