@@ -19,6 +19,10 @@ _좌표 모드_ 는 용도에 따라 두 가지로 분류한다:
 그러면 상자 위치에 따라 3가지 종류의 [Loot table](https://minecraft.gamepedia.com/Loot_table) 중 하나를 적용할 수 있다.  
 [JSON 간편 생성기](https://amaury.carrade.eu/minecraft/loot_tables)
 
+### 영역 트리거 발동
+스크립트에서 영역 트리거를 등록할 때 영역 태그를 지정할 수 있다.  
+직육면체 영역에 들어온 플레이어나 개체를 대상으로 스크립트 연산을 처리할 수 있다.
+
 ## 구조
 * 게임 - 게임은 각각 독립적인 좌표 태그 데이터베이스(coordinate_tags.yml)를 갖는다.
   * 태그 - 블록태그 또는 스폰태그
