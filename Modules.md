@@ -92,7 +92,13 @@ scriptModule.attachEventMonitor("GameStartEvent", { event ->
 ### 스케줄러
 #### 스크립트 예시
 ```Groovy
-// TODO
+
+// Closure 내부 코드를 5초에 한 번씩, 총 10회 반복한다.
+scriptModule.repeat(10, new Timer(TimeUnit.SECOND, 5), {
+    
+    // spawner 태그에 속하는 모든 좌표에 Zombie를 스폰한다.
+    mobModule.spawnMob("Zombie", "spawner")
+})
 ```
 
 ## 접근성 모듈
