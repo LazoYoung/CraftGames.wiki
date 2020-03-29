@@ -52,8 +52,8 @@
 * 몹 타입 판별
 
 ## 월드 모듈
-* 스캐미틱 설치
-* 전리품 상자 채우기 -  [Loot table](https://minecraft.gamepedia.com/Loot_table)
+* 구조물 설치 - [WorldEdit Schem](https://worldedit.enginehub.org/en/latest/usage/clipboard/#loading-and-saving)
+* 전리품 상자 채우기 - [Loot table](https://minecraft.gamepedia.com/Loot_table)
 * [월드 장벽](https://minecraft.gamepedia.com/World_border) 조작
 * [[영역 트리거|Triggers#area-trigger]]
 
