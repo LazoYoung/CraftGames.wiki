@@ -47,18 +47,18 @@
 ## 몹 모듈
 * 버킷 몹 스폰
 * MythicMob 스폰
-> 전리품을 Loot table로 지정 가능함.
+> 몹 전리품을 [Loot table](https://minecraft.gamepedia.com/Loot_table)로 지정 가능함.
 * 몹 사망 트리거
 * 몹 타입 판별
 
 ## 월드 모듈
 * 스캐미틱 설치
+* 전리품 상자 채우기 -  [Loot table](https://minecraft.gamepedia.com/Loot_table)
 * [월드 장벽](https://minecraft.gamepedia.com/World_border) 조작
 * [[영역 트리거|Triggers#area-trigger]]
 
 ## 아이템 모듈
 * [Loot table](https://minecraft.gamepedia.com/Loot_table) 불러오기
-* 전리품 상자 채우기
 * 종료 후 인벤토리 복구
 * 프리셋 모드
   * 상점: 대기실 또는 게임 중에 아이템을 구매/해금하는 모드이다.
@@ -98,7 +98,7 @@ scriptModule.repeat(10, new Timer(TimeUnit.SECOND, 5), {
 
 ## 보상 모듈
 게임종료 후 플레이어에게 보상을 분배할 때 사용된다.
-* 아이템 보상 - Loot table
+* 아이템 보상 - [Loot table](https://minecraft.gamepedia.com/Loot_table)
 * 돈 보상 - Vault
 
 ## 접근성 모듈
