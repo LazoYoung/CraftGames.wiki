@@ -47,6 +47,7 @@
 ## 몹 모듈
 * 버킷 몹 스폰
 * MythicMob 스폰
+> 전리품을 Loot table로 지정 가능함.
 * 몹 사망 트리거
 * 몹 타입 판별
 
@@ -56,7 +57,7 @@
 * [[영역 트리거|Triggers#area-trigger]]
 
 ## 아이템 모듈
-* [Loot table](https://minecraft.gamepedia.com/Loot_table) 파일 읽기
+* [Loot table](https://minecraft.gamepedia.com/Loot_table) 불러오기
 * 전리품 상자 채우기
 * 종료 후 인벤토리 복구
 * 프리셋 모드
@@ -98,6 +99,11 @@ scriptModule.repeat(10, new Timer(TimeUnit.SECOND, 5), {
     mobModule.spawnMob("Zombie", "spawner")
 })
 ```
+
+## 보상 모듈
+게임종료 후 플레이어에게 보상을 분배할 때 사용된다.
+* 아이템 보상 - Loot table
+* 돈 보상 - Vault
 
 ## 접근성 모듈
 * 파티 단체참여를 허용한다. 정원을 초과하면 남은 인원은 관전시킨다.
