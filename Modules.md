@@ -59,6 +59,7 @@
 * [[영역 트리거|Triggers#area-trigger]]
 
 ## 아이템 모듈
+* 아이템 스폰하기 (위치 지정은 좌표태그)
 * [Loot table](https://minecraft.gamepedia.com/Loot_table) 불러오기
 * 종료 후 인벤토리 복구
 * 프리셋
