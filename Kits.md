@@ -1,8 +1,8 @@
 # Overview
-A Kit is pre-defined set of items and potion-effects captured via `/game kit save`.  
-Players can select kit inside lobby or during respawn cooldown.  
-But you may configure a script to disable kit selection, to assign separate kit to each team, etc.  
-Almost everything you can imagine to utilize kits is possible with script.
+A Kit is a pre-defined set of items and potion-effects. By using `/game kit save`, you capture the snapshot of your inventory and potion-effects into a new kit.
+After you finish composing kits, players can select kit inside the lobby or during respawn cooldown.  
+However, you may configure it (via script) to disable kit selection, to assign separate kit to each team, etc.  
+Almost everything you can imagine to utilize kits is possible.
 
 ## Kit configuration
 
