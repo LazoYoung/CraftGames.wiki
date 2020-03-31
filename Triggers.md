@@ -2,6 +2,7 @@
 이벤트를 보다 간편하게 모니터링할 수 있게 만든 형태이다.  
 이벤트와 달리 등록 시점에서 대상을 명확히 지정할 수 있고, 트리거를 비활성화할 수도 있다.  
 
+트리거 함수의 자세한 정보는 [Javadoc](https://lazoyoung.github.io/CraftGames/)을 참조할 것.
 
 ## Setting a trigger
 Add a trigger in your script by calling relevant function.  
