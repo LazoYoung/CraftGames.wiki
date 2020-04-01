@@ -12,35 +12,24 @@ Find the list of available functions below.
 ## Player Module
 
 ### Kill Trigger
-- `PlayerModule.setKillTrigger(Player, BiConsumer<Player, Entity>)`
-  - BiConsumer executes when the given player kills an entity.
-- `PlayerModule.setKillTrigger(BiConsumer<Player, Entity>)`
-  - BiConsumer executes when any player kills an entity.
+- `PlayerModule.setKillTrigger(Player, Consumer<LivingEntity>)`
+  - Consumer executes when the specified player kills an entity.
 
 ### Death Trigger
-- `PlayerModule.setDeathTrigger(Player, Predicate<Player>)`
-  - Predicate executes when the given player dies.
-- `PlayerModule.setDeathTrigger(Predicate<Player>)`
-  - Predicate executes when any player dies.
+- `PlayerModule.setDeathTrigger(Player, Boolean, Runnable)`
+  - Runnable executes when the specified player dies.
+  - Boolean: Player is able to respawn if true. Otherwise, false is relevant.
 
 ### Example in Java
 ```java
-/*
- * The BiConsumer receives 2 objects - the `player` who killed the `entity`.
- * addScoreTo(Player) is an imaginary function for explanation purpose.
- */
-BiConsumer<Player, Entity> bc = { player, entity -> addScoreTo(player) };
-PlayerModule.setKillTrigger(bc);
+// Execute setHealth() whenever the player kills a living entity.
+Consumer<LivingEntity> consumer = { livingEntity -> player.setHealth(20) };
+PlayerModule.setKillTrigger(player, consumer);
 
-/* 
- * The Predicate receives Player who died, then returns
- * Boolean which determines if he/she can respawn or not.
- * canRespawn(Player) is an imaginary function for explanation purpose.
- */
-Predicate<Player> pr = { player -> canRespawn(player) };
-PlayerModule.setDeathTrigger(pr);
+// Don't let the player respawn, and then send message to him/her.
+Runnable runnable = { player.sendMessage("You died.") };
+PlayerModule.setDeathTrigger(player, false, runnable);
 ```
-
 
 ## World module
 
