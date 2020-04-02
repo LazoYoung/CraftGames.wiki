@@ -3,31 +3,34 @@
 게임에 필요하지만 스크립트로 처리하기 난해한 기능들을 모듈화하여 플러그인 내부에 구현하였다.
 예를 들면 게임 리소스를 불러오거나, 구조물을 생성하거나, 인벤토리를 복구하는 모듈도 있다.
 일부 모듈은 함수가 공개되어 있으므로 스크립트에서 이를 조작하여 각 게임 특성에 맞출 수 있다.
-  
-모듈 함수의 형태와 설명은 [Javadoc](https://lazoyoung.github.io/CraftGames/)을 참조할 것.
 
 # 모듈 목록
 
 ## 게임 모듈
+[→ 모듈 함수](https://lazoyoung.github.io/CraftGames/com/github/lazoyoung/craftgames/api/module/GameModule.html)
+
 * 진행시간 설정
 * 인원제한 설정
 * 중도참여 여부
-* 게임모드 설정
-* 게임 종료하기
+* [게임모드](https://minecraft.gamepedia.com/Commands/gamemode)
+* 승리 조건
+* PVP 설정
 * 공지 채팅 메시지 출력
+* 게임 종료
 
 ## 대기실 모듈
+[→ 모듈 함수](https://lazoyoung.github.io/CraftGames/com/github/lazoyoung/craftgames/api/module/LobbyModule.html)
+
 * [[대기실 좌표|Coordinate Tags]]
 * 대기시간 설정
 * 맵 투표
-* 준비 모드 (기본값: TRUE)
-> 시작할 때까지 Shift키로 준비하지 않은 유저는 대기실에 남겨지고, 나가기 또는 관전하기 중 선택해야 한다.  
-> 만약 모든 유저가 준비되면 게임을 곧바로 시작한다.
 * 출구 모드
   - 월드 (로컬 서버)
-  - 서버 (번지코드 필수)
+  - 서버 (번지코드 필요)
 
 ## 팀 모듈
+[→ 모듈 함수](https://lazoyoung.github.io/CraftGames/com/github/lazoyoung/craftgames/api/module/TeamModule.html)
+
 * 팀별 [[스폰 좌표|Coordinate Tags]]
 * 팀 조회 및 [설정](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/scoreboard/Team.html)
 * 플레이어를 특정 팀에 할당/변경
@@ -36,6 +39,8 @@
 * 팀 채팅기능
 
 ## 플레이어 모듈
+[→ 모듈 함수](https://lazoyoung.github.io/CraftGames/com/github/lazoyoung/craftgames/api/module/PlayerModule.html)
+
 * 개별 채팅 메시지 출력
 * 플레이어 조회 (전체 생존자, 팀, 사망자)
 * 텔레포트
@@ -48,6 +53,8 @@
 * [[사망 트리거|Triggers#death-trigger]]
 
 ## 몹 모듈
+[→ 모듈 함수](https://lazoyoung.github.io/CraftGames/com/github/lazoyoung/craftgames/api/module/MobModule.html)
+
 * 버킷 몹 스폰
 * MythicMob 스폰
 > 몹 전리품을 [Loot table](https://minecraft.gamepedia.com/Loot_table)로 지정 가능함.
@@ -55,12 +62,17 @@
 * 몹 타입 판별
 
 ## 월드 모듈
+[→ 모듈 함수](https://lazoyoung.github.io/CraftGames/com/github/lazoyoung/craftgames/api/module/WorldModule.html)
+
 * 구조물 설치 - [WorldEdit Schem](https://worldedit.enginehub.org/en/latest/usage/clipboard/#loading-and-saving)
 * 전리품 상자 채우기 - [Loot table](https://minecraft.gamepedia.com/Loot_table)
+* [월드 게임규칙](https://minecraft.gamepedia.com/Commands/gamerule) 설정
 * [월드 장벽](https://minecraft.gamepedia.com/World_border) 조작
 * [[영역 트리거|Triggers#area-trigger]]
 
 ## 아이템 모듈
+[→ 모듈 함수](https://lazoyoung.github.io/CraftGames/com/github/lazoyoung/craftgames/api/module/ItemModule.html)
+
 * 아이템 스폰하기 (위치 지정은 좌표태그)
 * [Loot table](https://minecraft.gamepedia.com/Loot_table) 불러오기
 * 종료 후 인벤토리 복구
@@ -71,6 +83,7 @@
   * 선택 안 함(기본 값)
 
 ## 스크립트 모듈
+[→ 모듈 함수](https://lazoyoung.github.io/CraftGames/com/github/lazoyoung/craftgames/api/module/ScriptModule.html)
 
 ### 버킷/게임 이벤트 모니터링
 #### 스크립트 예시
@@ -101,6 +114,7 @@ scriptModule.repeat(10, new Timer(TimeUnit.SECOND, 5), {
 ```
 
 ## 보상 모듈
+~~[→ 모듈 함수](https://lazoyoung.github.io/CraftGames/com/github/lazoyoung/craftgames/api/module/RewardModule.html)~~  
 게임종료 후 플레이어에게 보상을 분배할 때 사용된다.
 * 아이템 보상 - [Loot table](https://minecraft.gamepedia.com/Loot_table)
 * 돈 보상 - Vault
