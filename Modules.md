@@ -15,6 +15,7 @@
 * [게임모드](https://minecraft.gamepedia.com/Commands/gamemode)
 * 승리 조건
 * PVP 설정
+* 리스폰 여부
 * 공지 채팅 메시지 출력
 * 게임 종료
 
