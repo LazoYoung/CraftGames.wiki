@@ -16,6 +16,7 @@
 * 승리 조건
 * PVP 설정
 * 리스폰 여부
+* 리스폰 시간 설정
 * 공지 채팅 메시지 출력
 * 게임 종료
 
@@ -43,10 +44,9 @@
 [→ 모듈 함수](https://lazoyoung.github.io/CraftGames/com/github/lazoyoung/craftgames/api/module/PlayerModule.html)
 
 * 개별 채팅 메시지 출력
+* 개별 리스폰 시간 설정
 * 플레이어 조회 (전체 생존자, 팀, 사망자)
-* 텔레포트
 * 탈락시키기 (관전 모드로 전환)
-* 리스폰 타이머 설정
 * [[개인 스폰 좌표|Coordinate Tags]]
 * [[에디터 스폰 좌표|Coordinate Tags]]
 * [[관전자 스폰 좌표|Coordinate Tags]]
@@ -65,11 +65,14 @@
 ## 월드 모듈
 [→ 모듈 함수](https://lazoyoung.github.io/CraftGames/com/github/lazoyoung/craftgames/api/module/WorldModule.html)
 
-* 구조물 설치 - [WorldEdit Schem](https://worldedit.enginehub.org/en/latest/usage/clipboard/#loading-and-saving)
-* 전리품 상자 채우기 - [Loot table](https://minecraft.gamepedia.com/Loot_table)
-* [월드 게임규칙](https://minecraft.gamepedia.com/Commands/gamerule) 설정
+* 현재 맵 ID 확인하기
 * [월드 장벽](https://minecraft.gamepedia.com/World_border) 조작
-* [[영역 트리거|Triggers#area-trigger]]
+* [[영역 트리거|Triggers#area-trigger]] 등록
+* 날씨 조작
+* [월드 게임규칙](https://minecraft.gamepedia.com/Commands/gamerule) 설정
+* 전리품 상자 채우기 - [Loot table](https://minecraft.gamepedia.com/Loot_table)
+* 구조물 설치 - [WorldEdit Schem](https://worldedit.enginehub.org/en/latest/usage/clipboard/#loading-and-saving)
+* 스폰으로 텔레포트
 
 ## 아이템 모듈
 [→ 모듈 함수](https://lazoyoung.github.io/CraftGames/com/github/lazoyoung/craftgames/api/module/ItemModule.html)
