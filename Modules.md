@@ -118,6 +118,8 @@ scriptModule.repeat(10, new Timer(TimeUnit.SECOND, 5), {
 ```
 
 ## 보상 모듈
+_WIP_
+
 ~~[→ 모듈 함수](https://lazoyoung.github.io/CraftGames/com/github/lazoyoung/craftgames/api/module/RewardModule.html)~~  
 게임종료 후 플레이어에게 보상을 분배할 때 사용된다.
 * 아이템 보상 - [Loot table](https://minecraft.gamepedia.com/Loot_table)
