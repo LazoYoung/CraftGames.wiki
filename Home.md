@@ -14,3 +14,6 @@ __This plugin is under heavy development!__ Content may change over time.
 2. [[Modules]] - Collection of libraries for scripting.
 3. [[Triggers]] - Simplified event handling utility.
 4. [[Coordinate Tags]] - Integrated coordinate system for scripting.
+
+### Developer
+- [[Dependency Linkage]]
