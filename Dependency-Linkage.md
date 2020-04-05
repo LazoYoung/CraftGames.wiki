@@ -1,6 +1,6 @@
 ## Link to your project
-Follow these steps to hook CraftGames to your project.
-Instruction varies depending on what build tool you use: Maven or Gradle
+This page is for those developers who want to extend CraftGames with their project.  
+Follow these steps to hook CraftGames to your plugin, depending on what build tool you use: Maven or Gradle
 
 ### 1. Maven
 Add repository and dependency to pom.xml in your project:
