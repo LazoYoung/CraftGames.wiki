@@ -50,8 +50,6 @@
 * [[개인 스폰 좌표|Coordinate Tags]]
 * [[에디터 스폰 좌표|Coordinate Tags]]
 * [[관전자 스폰 좌표|Coordinate Tags]]
-* [[킬 트리거|Triggers#kill-trigger]]
-* [[사망 트리거|Triggers#death-trigger]]
 
 ## 몹 모듈
 [→ 모듈 함수](https://lazoyoung.github.io/CraftGames/com/github/lazoyoung/craftgames/api/module/MobModule.html)
@@ -59,7 +57,6 @@
 * 버킷 몹 스폰
 * MythicMob 스폰
 > 몹 전리품을 [Loot table](https://minecraft.gamepedia.com/Loot_table)로 지정 가능함.
-* 몹 사망 트리거
 * 몹 타입 판별
 
 ## 월드 모듈
@@ -67,7 +64,6 @@
 
 * 현재 맵 ID 확인하기
 * [월드 장벽](https://minecraft.gamepedia.com/World_border) 조작
-* [[영역 트리거|Triggers#area-trigger]] 등록
 * 날씨 조작
 * [월드 게임규칙](https://minecraft.gamepedia.com/Commands/gamerule) 설정
 * 전리품 상자 채우기 - [Loot table](https://minecraft.gamepedia.com/Loot_table)
