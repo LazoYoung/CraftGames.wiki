@@ -15,4 +15,5 @@ __This plugin is under heavy development!__ Content may change over time.
 3. [[Coordinate Tags]] - Integrated coordinate system for scripting.
 
 ### Developer
+- [Javadoc for script writers](https://lazoyoung.github.io/CraftGames/)
 - [[Dependency Linkage]]
