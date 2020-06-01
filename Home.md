@@ -1,7 +1,9 @@
 # CraftGames Wiki
 Welcome to CraftGames wiki!  
 Refer to index below to find the page you're looking for.  
-__This plugin is under heavy development!__ Content may change over time.  
+__System has changed significantly over the last few updates!__
+You've been warned that several part of this wiki is out of date.
+Anyone can contribute to improve it, much appreciated.
 
 ## Index
 
